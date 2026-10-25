@@ -67,6 +67,7 @@ Updated  Fallout 4 data to 1.11.221 release.
 - Updated Midnight Cult Fix
 - Updated Vault-Tec Tools
 - Updated SGO Wasteland Expansion
+- Updated Sim Settlements 2 Wasteland Reconstruction Kit
 
 As of this release Creation Club content is no longer optional. The following Creation Club content is required by addon packs in this list:
 
