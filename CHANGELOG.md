@@ -54,11 +54,11 @@ This modlist uses a modified semantic versioning to identify which competition i
 
 ## 4.29.0
 
-**Released:** `DD MMM 2026`
+**Released:** `25 Oct 2026`
 
 ### Info <!-- omit in toc -->
 
-Updated  Fallout 4 data to 1.11.221 release.
+Updated  Fallout 4 data to 1.11.240 release.
 
 - Updated Workshop Framework
 - Updated Sim Settlements 2
@@ -93,7 +93,7 @@ If you already own and have this content installed, it should be automatically f
 
 All addons that require Creation Club content are now unconditionally enabled. 
 
-**You MUST have the 1.11.221 Fallout 4 Anniversary Edition release installed via Steam. This release will duplicate it, and automagically downgrade it to the last known working 1.10.163 Fallout 4 release, while keeping all the updated Fallout 4 Next Gen content, and support for mods made with the updated Creation Kit.**
+**You MUST have the 1.11.240 Fallout 4 Anniversary Edition release installed via Steam. This release will duplicate it, and automagically downgrade it to the last known working 1.10.163 Fallout 4 release, while keeping all the updated Fallout 4 Next Gen content, and support for mods made with the updated Creation Kit.**
 
 ## 4.28.0
 
